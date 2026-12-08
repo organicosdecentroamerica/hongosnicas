@@ -13,3 +13,27 @@
 @media(max-width:720px){.container{width:min(100% - 36px,560px)}.site-header{height:70px}.menu-toggle{display:block}.main-nav{display:none;position:absolute;left:0;right:0;top:69px;background:#fffefa;padding:20px 24px 24px;border-bottom:1px solid var(--line);box-shadow:var(--shadow);align-items:stretch;flex-direction:column;gap:0}.main-nav.open{display:flex}.main-nav a{padding:12px 0;font-size:13px;border-bottom:1px solid #edf0e9}.main-nav .lang-link{border-left:0;padding-left:0}.hero-grid{grid-template-columns:1fr;padding-block:58px 45px}.hero h1{font-size:47px}.hero-art{height:300px;max-width:420px;justify-self:center}.mushroom-a{left:42px;top:125px}.mushroom-b{left:190px;top:80px}.mushroom-c{left:260px;top:175px}.trust-grid{padding-block:20px;display:grid;grid-template-columns:1fr;gap:10px}.section{padding:70px 0}.product-grid,.feature-grid,.split,.faq-layout,.contact-panel{grid-template-columns:1fr}.product-card{grid-template-columns:.85fr 1.15fr;min-height:290px}.product-visual{min-height:290px}.product-body{padding:22px 18px}.product-body h3{font-size:22px}.split{gap:20px}.feature-grid{gap:12px}.feature{min-height:auto}.faq-layout{gap:24px}.contact-panel{gap:20px}.footer-row{flex-wrap:wrap}.footer-row p{order:3;width:100%;margin:0}.whatsapp-float{right:14px;bottom:14px;padding:11px 14px}}
 @media(max-width:440px){.hero h1{font-size:41px}.hero-art{height:255px}.mushroom-a{left:20px;top:110px}.mushroom-b{left:150px;top:75px}.mushroom-c{left:220px;top:160px}.product-card{grid-template-columns:1fr}.product-visual{min-height:220px}.product-body{padding:25px}.button{width:100%}.hero-actions{flex-direction:column}.footer-row{align-items:flex-start}.brand{font-size:13px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+
+/* Hongos Nicas visual refresh — real product photography, accessible responsive layout */
+.brand{gap:12px}.brand-logo{width:54px;height:54px;object-fit:contain;display:block}.brand-copy{display:block}.brand-footer .brand-logo{width:48px;height:48px;filter:brightness(1.15)}
+.hero-photo{background:linear-gradient(115deg,#f4f3e9 0%,#f4f3e9 55%,#e8eddf 100%)}
+.hero-photo .hero-grid{min-height:590px;grid-template-columns:1.04fr .96fr;gap:48px}
+.hero-photo .hero-copy{position:relative;z-index:1}
+.hero-photo h1{font-size:clamp(39px,4.8vw,62px);max-width:650px}
+.hero-photo h1 em{display:block;color:#8a7955}
+.hero-photo-frame{margin:0;width:100%;height:430px;position:relative;border-radius:10px;overflow:hidden;background:#e5e8dc;box-shadow:0 22px 55px rgba(20,48,32,.16)}
+.hero-photo-frame img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-photo-frame figcaption{position:absolute;left:0;right:0;bottom:0;padding:16px 20px;background:linear-gradient(transparent,rgba(10,30,19,.82));color:#fff;font-size:11px;letter-spacing:.08em}
+.product-grid-four{grid-template-columns:repeat(2,minmax(0,1fr));max-width:1100px;gap:24px}
+.product-card-image{display:flex;flex-direction:column;min-height:0;overflow:hidden;border-radius:8px}
+.product-image{width:100%;height:245px;object-fit:cover;display:block;background:#eff0e8}
+.product-card-image .product-body{padding:25px 27px 29px;align-self:stretch}
+.product-card-image .product-body h3{font-size:25px}
+.production-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.production-photo{margin:0;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;box-shadow:0 8px 25px rgba(25,54,39,.06)}
+.production-photo img{width:100%;height:300px;display:block;object-fit:cover}
+.production-photo figcaption{padding:14px 17px;color:var(--forest);font-size:12px;font-weight:700}
+@media(max-width:950px){.hero-photo .hero-grid{gap:28px}.hero-photo-frame{height:360px}.product-grid-four{grid-template-columns:repeat(2,minmax(0,1fr))}.production-photo img{height:250px}}
+@media(max-width:720px){.brand-logo{width:47px;height:47px}.hero-photo .hero-grid{grid-template-columns:1fr;padding-block:48px 42px}.hero-photo h1{font-size:clamp(38px,10vw,50px)}.hero-photo-frame{height:340px;max-width:560px}.product-grid-four{grid-template-columns:1fr}.product-image{height:260px}.production-grid{grid-template-columns:1fr}.production-photo img{height:300px}.product-card-image .product-body{padding:24px}}
+@media(max-width:440px){.hero-photo-frame{height:285px}.product-image{height:225px}.production-photo img{height:260px}}
