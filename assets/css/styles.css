@@ -484,3 +484,13 @@
 @media(max-width:720px){
 .social-oyster-gallery{height:220px;gap:6px;padding:0 16px 4px;overflow:hidden}
 }
+
+
+/* Make featured content artwork itself a clear, accessible link */
+.social-feature-image-link{display:block;line-height:0;overflow:hidden}
+.social-feature-card>.social-feature-image-link>img{display:block;width:100%;height:220px;object-fit:cover}
+.social-feature-gallery-link{height:245px}
+.social-feature-image-link:focus-visible{outline:3px solid var(--moss);outline-offset:-3px}
+.social-feature-image-link img{transition:transform .2s ease}
+.social-feature-image-link:hover img{transform:scale(1.025)}
+@media(max-width:720px){.social-feature-gallery-link{height:220px}.social-feature-card>.social-feature-image-link>img{height:220px}}
