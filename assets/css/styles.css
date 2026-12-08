@@ -380,3 +380,12 @@
 .social-icon-links .social-icon .social-icon-label{display:block!important;color:#234a35!important;font:600 9px/1.1 Arial,sans-serif!important;white-space:nowrap!important}
 .site-footer .social-icon-links{margin:0 12px;justify-content:center}
 @media(max-width:720px){.site-footer .social-icon-links{margin:12px 0;justify-content:flex-start}.social-icon-links .social-icon{width:54px!important;height:60px!important;min-width:54px}}
+
+
+/* Social icon rendering safeguard: SVGs remain visible even if other theme rules override them. */
+.social-icon-links a.social-icon{display:inline-flex!important;align-items:center!important;justify-content:center!important;flex-direction:column!important;gap:4px!important;overflow:visible!important}
+.social-icon-links a.social-icon>svg{display:block!important;position:static!important;flex:0 0 24px!important;width:24px!important;height:24px!important;min-width:24px!important;min-height:24px!important;max-width:24px!important;max-height:24px!important;visibility:visible!important;opacity:1!important;overflow:visible!important}
+.social-icon-links a.social-icon>svg path,.social-icon-links a.social-icon>svg rect,.social-icon-links a.social-icon>svg circle{vector-effect:non-scaling-stroke}
+.social-icon-links a.social-icon.social-instagram>svg{fill:none!important;stroke:currentColor!important;stroke-width:1.8!important}
+.social-icon-links a.social-icon.social-instagram>svg .icon-dot{fill:currentColor!important;stroke:none!important}
+.social-icon-links a.social-icon.social-google>svg{fill:#4285f4!important;stroke:none!important}
