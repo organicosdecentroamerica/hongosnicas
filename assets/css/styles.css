@@ -450,3 +450,19 @@
 @media(max-width:850px){.cultivation-story{grid-template-columns:1fr;gap:15px}.cultivation-story-copy{max-width:700px}.value-added-grid{gap:14px}.value-added-card img{height:180px}}
 @media(max-width:620px){.cultivation-showcase{padding:64px 0}.cultivation-heading{margin-bottom:34px}.cultivation-gallery{grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:9px}.cultivation-photo img{height:170px;min-height:170px}.cultivation-photo-feature{grid-column:1/-1;grid-row:auto}.cultivation-photo-feature img{height:245px;min-height:245px}.cultivation-photo figcaption{font-size:10px;padding:24px 10px 10px}.reishi-feature{grid-template-columns:1fr;gap:16px;padding:16px;margin-bottom:45px}.reishi-photo{max-width:250px}.reishi-copy h3{font-size:25px}.value-added-grid{grid-template-columns:1fr;max-width:420px}.value-added-card{display:grid;grid-template-columns:42% 58%;align-items:stretch}.value-added-card img{height:100%;min-height:165px;padding:6px}.value-added-card>div{padding:15px 13px}.value-added-card h4{font-size:18px}.value-added-card p{font-size:11px}}
 @media(prefers-reduced-motion:reduce){.cultivation-photo img{transition:none}.cultivation-photo:hover img{transform:none}}
+
+
+/* Homepage hero caption: keep the descriptive line visible without covering the artwork.
+   The wording remains available to visitors; the image itself stays unobstructed. */
+.home-hero-art figcaption {
+  position: relative;
+  inset: auto;
+  display: block;
+  padding: 12px 18px;
+  background: #173b2c;
+  color: #f5f4e9;
+  font-size: 11px;
+  line-height: 1.55;
+  letter-spacing: .04em;
+  text-align: center;
+}
