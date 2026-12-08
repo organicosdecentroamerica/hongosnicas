@@ -415,3 +415,38 @@
    width:100%!important;height:auto!important;max-height:none!important;object-fit:contain!important;
  }
 }
+
+/* Cultivation showcase: authentic farm photography and value-added products. */
+.cultivation-showcase{background:linear-gradient(180deg,#f8f7f0 0%,#fff 62%);overflow:hidden}
+.cultivation-heading{max-width:790px;margin-bottom:56px}
+.cultivation-heading>p:last-child{font-size:15px;line-height:1.9}
+.cultivation-story{display:grid;grid-template-columns:minmax(220px,.72fr) minmax(0,1.65fr);gap:34px;align-items:center;margin:0 auto 38px;max-width:1160px}
+.cultivation-story-copy{padding:12px 0}
+.cultivation-label{display:inline-block;color:#71834f;font-size:10px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;margin-bottom:12px}
+.cultivation-story-copy h3,.reishi-copy h3,.value-added-intro h3{font-family:'Playfair Display',Georgia,serif;color:var(--forest);font-size:clamp(25px,3vw,34px);font-weight:500;line-height:1.2;margin:0 0 15px}
+.cultivation-story-copy p,.reishi-copy p,.value-added-intro p{color:var(--muted);font-size:13px;line-height:1.9}
+.cultivation-gallery{display:grid;grid-template-columns:1.15fr 1fr;grid-template-rows:repeat(2,minmax(150px,1fr));gap:14px;min-width:0}
+.cultivation-photo,.reishi-photo{position:relative;margin:0;overflow:hidden;background:#f0eee5;border-radius:5px}
+.cultivation-photo img{display:block;width:100%;height:100%;min-height:170px;object-fit:cover;transition:transform .5s ease}
+.cultivation-photo-feature{grid-row:span 2}
+.cultivation-photo-feature img{min-height:354px}
+.cultivation-photo figcaption,.reishi-photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 15px 13px;color:#fff;font-size:11px;font-weight:700;letter-spacing:.04em;background:linear-gradient(transparent,rgba(15,35,23,.72))}
+.cultivation-photo:hover img{transform:scale(1.035)}
+.reishi-feature{display:grid;grid-template-columns:minmax(210px,.72fr) 1.4fr;gap:30px;align-items:center;max-width:900px;margin:0 auto 62px;padding:24px;background:#f5f3e9;border:1px solid #e8e5d8;border-radius:8px}
+.reishi-photo{max-width:320px;width:100%;justify-self:center;aspect-ratio:1/1}
+.reishi-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.reishi-copy h3{font-size:27px}
+.value-added-intro{text-align:center;max-width:720px;margin:0 auto 25px}
+.value-added-intro h3{font-size:clamp(25px,3vw,32px)}
+.value-added-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:1080px;margin:auto}
+.value-added-card{background:#fff;border:1px solid var(--line);box-shadow:0 8px 26px rgba(25,54,39,.055);min-width:0}
+.value-added-card img{display:block;width:100%;height:210px;object-fit:contain;background:#f8f7f1;padding:10px}
+.value-added-card>div{padding:19px 20px 22px}
+.value-added-card span{font-size:9px;letter-spacing:.14em;color:#78865b;font-weight:800}
+.value-added-card h4{font-family:'Playfair Display',Georgia,serif;color:var(--forest);font-size:21px;font-weight:500;margin:8px 0}
+.value-added-card p{font-size:12px;line-height:1.75;color:var(--muted);margin:0}
+.cultivation-contact{text-align:center;margin:34px auto 0;color:var(--muted);font-size:13px;line-height:1.8}
+.cultivation-contact a{color:var(--forest);font-weight:800;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:850px){.cultivation-story{grid-template-columns:1fr;gap:15px}.cultivation-story-copy{max-width:700px}.value-added-grid{gap:14px}.value-added-card img{height:180px}}
+@media(max-width:620px){.cultivation-showcase{padding:64px 0}.cultivation-heading{margin-bottom:34px}.cultivation-gallery{grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:9px}.cultivation-photo img{height:170px;min-height:170px}.cultivation-photo-feature{grid-column:1/-1;grid-row:auto}.cultivation-photo-feature img{height:245px;min-height:245px}.cultivation-photo figcaption{font-size:10px;padding:24px 10px 10px}.reishi-feature{grid-template-columns:1fr;gap:16px;padding:16px;margin-bottom:45px}.reishi-photo{max-width:250px}.reishi-copy h3{font-size:25px}.value-added-grid{grid-template-columns:1fr;max-width:420px}.value-added-card{display:grid;grid-template-columns:42% 58%;align-items:stretch}.value-added-card img{height:100%;min-height:165px;padding:6px}.value-added-card>div{padding:15px 13px}.value-added-card h4{font-size:18px}.value-added-card p{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.cultivation-photo img{transition:none}.cultivation-photo:hover img{transform:none}}
