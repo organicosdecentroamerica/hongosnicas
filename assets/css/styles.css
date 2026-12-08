@@ -128,3 +128,7 @@
   .social-feature-grid,
   .recipe-cards { min-width: 0; }
 }
+
+
+/* Keep the bilingual Nicaraguans & expats campaign artwork fully visible at every breakpoint */
+.audience-card>img.audience-feature-banner{height:auto;aspect-ratio:16/9;object-fit:contain;background:#173b2c}
