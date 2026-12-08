@@ -1,10 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-<url><loc>https://organicosdecentroamerica.github.io/hongosnicas/</loc><xhtml:link rel="alternate" hreflang="es-NI" href="https://organicosdecentroamerica.github.io/hongosnicas/"/><xhtml:link rel="alternate" hreflang="en" href="https://organicosdecentroamerica.github.io/hongosnicas/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://organicosdecentroamerica.github.io/hongosnicas/"/></url>
-<url><loc>https://organicosdecentroamerica.github.io/hongosnicas/en/</loc><xhtml:link rel="alternate" hreflang="es-NI" href="https://organicosdecentroamerica.github.io/hongosnicas/"/><xhtml:link rel="alternate" hreflang="en" href="https://organicosdecentroamerica.github.io/hongosnicas/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://organicosdecentroamerica.github.io/hongosnicas/"/></url>
-<url><loc>https://organicosdecentroamerica.github.io/hongosnicas/novedades.html</loc><xhtml:link rel="alternate" hreflang="es-NI" href="https://organicosdecentroamerica.github.io/hongosnicas/novedades.html"/><xhtml:link rel="alternate" hreflang="en" href="https://organicosdecentroamerica.github.io/hongosnicas/en/social.html"/></url>
-<url><loc>https://organicosdecentroamerica.github.io/hongosnicas/en/social.html</loc><xhtml:link rel="alternate" hreflang="es-NI" href="https://organicosdecentroamerica.github.io/hongosnicas/novedades.html"/><xhtml:link rel="alternate" hreflang="en" href="https://organicosdecentroamerica.github.io/hongosnicas/en/social.html"/></url>
-<url><loc>https://organicosdecentroamerica.github.io/hongosnicas/recetas.html</loc><xhtml:link rel="alternate" hreflang="es-NI" href="https://organicosdecentroamerica.github.io/hongosnicas/recetas.html"/><xhtml:link rel="alternate" hreflang="en" href="https://organicosdecentroamerica.github.io/hongosnicas/en/recipes.html"/></url>
-<url><loc>https://organicosdecentroamerica.github.io/hongosnicas/en/recipes.html</loc><xhtml:link rel="alternate" hreflang="es-NI" href="https://organicosdecentroamerica.github.io/hongosnicas/recetas.html"/><xhtml:link rel="alternate" hreflang="en" href="https://organicosdecentroamerica.github.io/hongosnicas/en/recipes.html"/></url>
-<url><loc>https://organicosdecentroamerica.github.io/hongosnicas/mundo-de-honguito-nica.html</loc><xhtml:link rel="alternate" hreflang="es-NI" href="https://organicosdecentroamerica.github.io/hongosnicas/mundo-de-honguito-nica.html"/><xhtml:link rel="alternate" hreflang="en" href="https://organicosdecentroamerica.github.io/hongosnicas/en/little-nica-mushroom-world.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://organicosdecentroamerica.github.io/hongosnicas/mundo-de-honguito-nica.html"/></url>
-<url><loc>https://organicosdecentroamerica.github.io/hongosnicas/en/little-nica-mushroom-world.html</loc><xhtml:link rel="alternate" hreflang="es-NI" href="https://organicosdecentroamerica.github.io/hongosnicas/mundo-de-honguito-nica.html"/><xhtml:link rel="alternate" hreflang="en" href="https://organicosdecentroamerica.github.io/hongosnicas/en/little-nica-mushroom-world.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://organicosdecentroamerica.github.io/hongosnicas/mundo-de-honguito-nica.html"/></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://organicosdecentroamerica.github.io/hongosnicas/</loc>
+  </url>
+  <url>
+    <loc>https://organicosdecentroamerica.github.io/hongosnicas/en/</loc>
+  </url>
+  <url>
+    <loc>https://organicosdecentroamerica.github.io/hongosnicas/novedades.html</loc>
+  </url>
+  <url>
+    <loc>https://organicosdecentroamerica.github.io/hongosnicas/en/social.html</loc>
+  </url>
+  <url>
+    <loc>https://organicosdecentroamerica.github.io/hongosnicas/recetas.html</loc>
+  </url>
+  <url>
+    <loc>https://organicosdecentroamerica.github.io/hongosnicas/en/recipes.html</loc>
+  </url>
+  <url>
+    <loc>https://organicosdecentroamerica.github.io/hongosnicas/mundo-de-honguito-nica.html</loc>
+  </url>
+  <url>
+    <loc>https://organicosdecentroamerica.github.io/hongosnicas/en/little-nica-mushroom-world.html</loc>
+  </url>
+</urlset>
