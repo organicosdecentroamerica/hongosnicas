@@ -394,3 +394,24 @@
 .site-header .main-nav a.kids-nav-link{display:inline-flex;align-items:center;gap:6px;padding:9px 13px;border-radius:999px;background:#fff0b5;color:#285b39!important;border:1px solid #edcf68;font-weight:850;box-shadow:0 2px 0 #d8b84e;white-space:nowrap}
 .site-header .main-nav a.kids-nav-link:hover,.site-header .main-nav a.kids-nav-link[aria-current=page]{background:#285b39;color:#fff!important;border-color:#285b39}
 @media(max-width:720px){.site-header .main-nav a.kids-nav-link{display:flex;width:100%;justify-content:center;margin:5px 0}}
+
+/* Honguito Nica: preserve complete educational artwork on every viewport. */
+.kids-page .kids-hero-art,
+.kids-page .kids-card > img,
+.kids-page .kids-visit > img{
+  display:block!important;width:100%!important;height:auto!important;
+  max-height:none!important;aspect-ratio:auto!important;
+  object-fit:contain!important;object-position:center center!important;
+  background:#fff!important;
+}
+.kids-page .kids-card > img{padding:clamp(8px,1.5vw,18px);border-bottom:1px solid #e5eddc}
+.kids-page .kids-hero-art{padding:clamp(5px,1vw,12px)}
+.kids-page .kids-visit > img{padding:clamp(5px,1vw,12px)}
+.kids-page .kids-card,.kids-page .kids-card-body,
+.kids-page .kids-hero-grid>div,.kids-page .kids-visit-copy{min-width:0}
+.kids-page img{max-width:100%}
+@media(max-width:760px){
+ .kids-page .kids-hero-art,.kids-page .kids-card>img,.kids-page .kids-visit>img{
+   width:100%!important;height:auto!important;max-height:none!important;object-fit:contain!important;
+ }
+}
