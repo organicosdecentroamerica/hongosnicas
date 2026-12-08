@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://organicosdecentroamerica.github.io/hongosnicas/sitemap.xml
