@@ -218,3 +218,86 @@
     margin: 28px auto 0;
   }
 }
+
+
+/* Social network cards — four independent bilingual campaign images, fully clickable */
+.social-network-grid{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  align-items:stretch;
+  gap:22px;
+}
+.social-network-card{
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+  overflow:hidden;
+  border:1px solid rgba(35,65,46,.13);
+  border-radius:12px;
+  background:#fff;
+  color:inherit;
+  text-decoration:none;
+  box-shadow:0 8px 26px rgba(25,54,39,.07);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.social-network-card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 16px 36px rgba(25,54,39,.14);
+  border-color:rgba(35,65,46,.28);
+}
+.social-network-card:focus-visible{
+  outline:3px solid #8a7955;
+  outline-offset:4px;
+}
+.social-network-card>img{
+  display:block;
+  order:0;
+  width:100%;
+  height:auto !important;
+  aspect-ratio:1 / 1;
+  object-fit:contain !important;
+  object-position:center;
+  background:#f4f3ec;
+}
+.social-network-card .social-card-copy{
+  order:1;
+  display:flex;
+  flex:1;
+  flex-direction:column;
+  gap:7px;
+  min-height:0;
+  padding:17px 18px 19px;
+}
+.social-network-card .social-card-copy b{
+  font:600 20px/1.2 'Playfair Display',Georgia,serif;
+  color:var(--forest);
+}
+.social-network-card .social-card-copy small{
+  font-size:12px;
+  line-height:1.65;
+  color:var(--muted);
+}
+.social-network-card .social-card-copy strong{
+  display:inline-block;
+  margin-top:5px;
+  padding-top:8px;
+  color:var(--forest);
+  font-size:11px;
+  font-weight:700;
+}
+.social-facebook{border-top:4px solid #1877f2}
+.social-instagram{border-top:4px solid #c13584}
+.social-tiktok{border-top:4px solid #111}
+.social-youtube{border-top:4px solid #e62117}
+@media(max-width:1050px){
+  .social-network-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+}
+@media(max-width:560px){
+  .social-network-grid{grid-template-columns:minmax(0,1fr);max-width:430px;gap:18px}
+  .social-network-card .social-card-copy{padding:15px 17px 17px}
+  .social-network-card .social-card-copy b{font-size:19px}
+}
+@media(prefers-reduced-motion:reduce){
+  .social-network-card{transition:none}
+  .social-network-card:hover{transform:none}
+}
