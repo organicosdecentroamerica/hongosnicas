@@ -368,3 +368,15 @@
 .footer-social .social-icon svg{width:17px;height:17px}
 @media(max-width:820px){.contact-grid{grid-template-columns:1fr}.contact-map-card{min-height:350px}.contact-map{min-height:290px}}
 @media(max-width:560px){.contact-section{padding:58px 0}.contact-heading h2{font-size:36px}.contact-map-card{padding:13px;min-height:330px}.map-heading{align-items:flex-start;flex-direction:column}.contact-map{min-height:260px}.business-inquiry-form{grid-template-columns:1fr;gap:14px}.form-field-wide,.form-submit-row{grid-column:auto}.form-submit-row{align-items:flex-start;flex-direction:column}.form-submit-row .button{width:100%}.social-icon{width:42px;height:42px}}
+
+
+/* Social links: force visible, high-contrast icons and captions in contact and footer areas */
+.social-icon-links{display:flex!important;align-items:flex-start!important;flex-wrap:wrap;gap:12px!important;margin:8px 0 4px}
+.social-icon-links .social-icon{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:4px!important;width:58px!important;height:62px!important;min-width:58px;background:#edf1e9!important;color:#234a35!important;border:1px solid #cbd6c8!important;border-radius:9px!important;text-decoration:none!important;opacity:1!important;visibility:visible!important}
+.social-icon-links .social-icon svg{display:block!important;visibility:visible!important;opacity:1!important;width:23px!important;height:23px!important;fill:currentColor!important;stroke:currentColor}
+.social-icon-links .social-icon.social-instagram svg{fill:none!important;stroke:currentColor!important;stroke-width:1.8}
+.social-icon-links .social-icon.social-instagram .icon-dot{fill:currentColor!important;stroke:none!important}
+.social-icon-links .social-icon.social-google svg{fill:#4285f4!important;stroke:none!important}
+.social-icon-links .social-icon .social-icon-label{display:block!important;color:#234a35!important;font:600 9px/1.1 Arial,sans-serif!important;white-space:nowrap!important}
+.site-footer .social-icon-links{margin:0 12px;justify-content:center}
+@media(max-width:720px){.site-footer .social-icon-links{margin:12px 0;justify-content:flex-start}.social-icon-links .social-icon{width:54px!important;height:60px!important;min-width:54px}}
