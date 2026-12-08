@@ -389,3 +389,8 @@
 .social-icon-links a.social-icon.social-instagram>svg{fill:none!important;stroke:currentColor!important;stroke-width:1.8!important}
 .social-icon-links a.social-icon.social-instagram>svg .icon-dot{fill:currentColor!important;stroke:none!important}
 .social-icon-links a.social-icon.social-google>svg{fill:#4285f4!important;stroke:none!important}
+
+/* Dedicated navigation entry for the Honguito Nica children's learning hub. */
+.site-header .main-nav a.kids-nav-link{display:inline-flex;align-items:center;gap:6px;padding:9px 13px;border-radius:999px;background:#fff0b5;color:#285b39!important;border:1px solid #edcf68;font-weight:850;box-shadow:0 2px 0 #d8b84e;white-space:nowrap}
+.site-header .main-nav a.kids-nav-link:hover,.site-header .main-nav a.kids-nav-link[aria-current=page]{background:#285b39;color:#fff!important;border-color:#285b39}
+@media(max-width:720px){.site-header .main-nav a.kids-nav-link{display:flex;width:100%;justify-content:center;margin:5px 0}}
